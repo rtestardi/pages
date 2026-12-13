@@ -4,7 +4,7 @@
 **[Calchemy Units Calculator](https://rtestardi.github.io/calchemy/calchemy.html) -- Calchemy™ -- Math Magic**
 > [How does Calchemy work?](https://github.com/rtestardi/calchemy/wiki/How-does-Calchemy-work%3F) -- technical details of dimensional computations
 > <br/>
-> [The History of Calchemy™, 1988 to Present](https://github.com/rtestardi/calchemy/wiki/The-History-of-Calchemy%E2%84%A2%2C-1988-to-Present) -- 40 years of recreational math!
+> [The History of Calchemy™, 1988 to Present](https://github.com/rtestardi/calchemy/wiki/The-History-of-Calchemy%E2%84%A2%2C-1988-to-Present) -- 4 decades of recreational math!
 > <br/>
 > [Dimensional Analysis 101](https://rtestardi.github.io/pages/dimensional.analysis.pdf) -- an introduction to dimensional analysis for students and engineers
 > <br/>
