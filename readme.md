@@ -1,7 +1,7 @@
 [rtestardi](https://github.com/rtestardi)'s GitHub Pages sites
 
 -----
-**[Calchemy Units Calculator](https://rtestardi.github.io/calchemy/calchemy.html) -- Calchemy™ -- Math Magic**
+**[Calchemy™ Units Calculator](https://rtestardi.github.io/calchemy/calchemy.html) -- Math Magic**
 > [How does Calchemy work?](https://github.com/rtestardi/calchemy/wiki/How-does-Calchemy-work%3F) -- technical details of dimensional computations
 > <br/>
 > [The History of Calchemy™, 1988 to Present](https://github.com/rtestardi/calchemy/wiki/The-History-of-Calchemy%E2%84%A2%2C-1988-to-Present) -- 4 decades of recreational math!
